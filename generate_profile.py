@@ -32,7 +32,7 @@ def load_portrait():
 INFO = [
     ("__header__", "shreyash patange", ""),
     ("__rule__", "", ""),
-    ("Role",     "Backend Developer Intern @ Intangles Lab, Pune", "val"),
+    ("Role",     "Trainee Software Engineer @ Intangles Lab, Pune", "val"),
     ("Edu",      "B.E. E&TC, PICT Pune  ·  Class of 2026", "val"),
     ("Focus",    "Backend Engineering  ·  Agentic AI / LLMs", "accent"),
     ("__blank__", "", ""),
