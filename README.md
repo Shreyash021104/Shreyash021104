@@ -6,6 +6,10 @@
   <img alt="Shreyash Patange — Backend Developer & AI Engineer" src="https://raw.githubusercontent.com/Shreyash021104/Shreyash021104/main/dark.svg">
 </picture>
 
+<br>
+
+<img alt="Profile views" src="https://hits.sh/github.com/Shreyash021104.svg?label=profile%20views&amp;color=8250df">
+
 </div>
 
 <!--
